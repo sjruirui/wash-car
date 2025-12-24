@@ -1,0 +1,9 @@
+{
+  "mysql": {
+  "MYSQL_HOST": "8.148.85.137",
+  "MYSQL_PORT": "3306",
+  "MYSQL_USER": "Ruiui",
+  "MYSQL_PASSWORD": "123456",
+  "MYSQL_DATABASE": "xiche"
+  }
+}

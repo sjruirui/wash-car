@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+PyMySQL
+python-jose
+bcrypt
+Werkzeug
+Jinja2
+click
+itsdangerous
